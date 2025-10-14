@@ -15,7 +15,7 @@
     -date de création (string, format ISO 8601)
     -date de modification (string, format ISO 8601)
     -date de complétion (string, format ISO 8601, nullable)
-    compteur de temps passé (integer, en minutes)
+    -compteur de temps passé (integer, en minutes)
     -description (string, nullable)
     -assignation (string, nullable)
     -documentation (array de strings, nullable)
