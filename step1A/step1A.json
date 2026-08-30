@@ -1,1 +1,7 @@
-
+{
+  "idTask": 1,
+  "title": "Envoyer email à monsieur Christoffel",
+  "note": "Au sujet du devoir sur les données JSON",
+  "dateCreated": "2025-10-22",
+  "dateFinished": "2025-10-29"
+}

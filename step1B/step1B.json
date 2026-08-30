@@ -1,1 +1,22 @@
-
+[
+  {
+    "idPriority": 1,
+    "priority": "Très basse"
+  },
+  {
+    "idPriority": 2,
+    "priority": "Basse"
+  },
+  {
+    "idPriority": 3,
+    "priority": "Moyenne"
+  },
+  {
+    "idPriority": 4,
+    "priority": "Haute"
+  },
+  {
+    "idPriority": 5,
+    "priority": "Critique"
+  }
+]
